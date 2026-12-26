@@ -2,7 +2,7 @@
 
 ## Current milestone
 
-**Playable vertical slice — systems hardening pass** — implementation is data-driven and preserves the approved GDD. This is not yet a final production release: authored content, final art/audio, and device-matrix QA remain open.
+**Playable vertical slice — systems and visual foundation pass** — implementation is data-driven and preserves the approved GDD. This is not yet a final production release: authored content, hero art/audio, and device-matrix QA remain open.
 
 ## Completed
 
@@ -27,6 +27,7 @@
 - [x] Local save, reset, JSON export, and JSON import.
 - [x] PWA manifest and service worker for offline shell caching.
 - [x] Schema-bounded save normalization, backup slot, export/import validation, and portrait-device guard.
+- [x] First original visual assets integrated into the Phaser scenes: kingdom background plus light-plains and ash-valley battle art.
 
 ## Remaining production work
 
@@ -56,6 +57,8 @@
 - 2026-12-26: Added automated save normalization/export/import/backup test; `npm test` now covers smoke, content cardinality, and save integrity.
 - 2026-12-26: Production build passed after troop-type, ultimate-charge, AI movement, hero kit display, and portrait-guard changes; Vite still reports a Phaser bundle-size warning.
 - 2026-12-26: Headless Android-touch browser run passed landscape RTL, recruitment modal with three troop types, hero kit display, battle launch, save action, portrait guard, and zero page errors.
+- 2026-12-27: Generated and integrated original 2816×1584 kingdom, light-plains, and ash-valley backgrounds; browser resource inspection confirmed all assets loaded with zero page errors.
+- 2026-12-27: Preview service was restarted from the current working tree after the prior idle-killed process; no permanent deployment was created.
 
 ## Android preview verification
 
