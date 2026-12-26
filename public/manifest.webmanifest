@@ -1,0 +1,12 @@
+{
+  "name": "Crown of Dawn — تاج الفجر",
+  "short_name": "تاج الفجر",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0e1425",
+  "theme_color": "#101629",
+  "icons": []
+}
