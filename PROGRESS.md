@@ -48,3 +48,9 @@
 - 2026-12-26: `npm run build` passed. Vite reports a bundle-size optimization warning because Phaser is intentionally shipped as part of the first mobile build; code splitting is a later optimization task.
 - 2026-12-26: Chromium smoke test passed for Arabic shell, four resource counters, kingdom view, five region cards, twelve hero cards, defense controls, navigation, and a real battle launch from the world map with no page errors.
 - 2026-12-26: Service worker registration and local save/export/import paths are wired; full device-matrix validation remains open.
+
+## Android preview verification
+
+- 2026-12-26: Public Vite preview verified with HTTP 200 through the Manus forwarding host.
+- 2026-12-26: Android Chrome emulation in landscape with touch enabled passed Arabic RTL detection, resource counters, kingdom screen, five region cards, twelve hero cards, defense controls, world navigation, and a real tactical battle launch with no page errors.
+- 2026-12-26: Added Vite host allow-list configuration for the public preview domain; existing gameplay code and features were preserved.
