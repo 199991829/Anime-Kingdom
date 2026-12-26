@@ -2,7 +2,7 @@
 
 ## Current milestone
 
-**Playable foundation / vertical slice** — implementation is data-driven and preserves the approved GDD. This document is updated with each meaningful system change.
+**Playable vertical slice — systems hardening pass** — implementation is data-driven and preserves the approved GDD. This is not yet a final production release: authored content, final art/audio, and device-matrix QA remain open.
 
 ## Completed
 
@@ -16,14 +16,17 @@
 - [x] Barracks troop recruitment and troop level progression.
 - [x] Twelve data-driven hero slots with neutral labels; names/biographies remain TBD.
 - [x] Hero XP, levels, roles, elements, abilities, and ultimate charge.
+- [x] Structured troop types for infantry, archers, and mages with distinct stats, costs, ranges, and recruitment UI.
 - [x] Five-region world map data and 40-battle progression structure.
 - [x] Fully interactive 6×8 tactical grid.
 - [x] Deployment of 3 heroes and 5 army units.
-- [x] Terrain modifiers, elemental advantage, flanking, turns, attacks, enemy AI, victory/defeat.
+- [x] Terrain modifiers, elemental advantage, flanking, Manhattan movement, occupied-cell prevention, turns, attacks, enemy AI, victory/defeat.
+- [x] Ultimate charge increments on hero attacks and ultimate activation consumes a full charge.
 - [x] Warlord/boss encounter hooks and Crown fragment rewards.
 - [x] Siege/defense resolution affected by walls, towers, and stationed troops.
 - [x] Local save, reset, JSON export, and JSON import.
 - [x] PWA manifest and service worker for offline shell caching.
+- [x] Schema-bounded save normalization, backup slot, export/import validation, and portrait-device guard.
 
 ## Remaining production work
 
@@ -34,6 +37,8 @@
 - [ ] Device matrix testing on representative Android browsers and low-memory devices.
 - [ ] Balance pass for economy, combat, campaign pacing, and the 8–12 hour target.
 - [ ] Final accessibility pass for text scaling, contrast, touch targets, and safe-area behavior.
+- [ ] Persist/resume an in-progress tactical battle after reload; current save is safe at decision boundaries but battle scene state is not serialized.
+- [ ] Replace the current fixed three-hero/five-slot deployment with player-selectable formation placement.
 
 ## Verification log
 
@@ -48,6 +53,9 @@
 - 2026-12-26: `npm run build` passed. Vite reports a bundle-size optimization warning because Phaser is intentionally shipped as part of the first mobile build; code splitting is a later optimization task.
 - 2026-12-26: Chromium smoke test passed for Arabic shell, four resource counters, kingdom view, five region cards, twelve hero cards, defense controls, navigation, and a real battle launch from the world map with no page errors.
 - 2026-12-26: Service worker registration and local save/export/import paths are wired; full device-matrix validation remains open.
+- 2026-12-26: Added automated save normalization/export/import/backup test; `npm test` now covers smoke, content cardinality, and save integrity.
+- 2026-12-26: Production build passed after troop-type, ultimate-charge, AI movement, hero kit display, and portrait-guard changes; Vite still reports a Phaser bundle-size warning.
+- 2026-12-26: Headless Android-touch browser run passed landscape RTL, recruitment modal with three troop types, hero kit display, battle launch, save action, portrait guard, and zero page errors.
 
 ## Android preview verification
 

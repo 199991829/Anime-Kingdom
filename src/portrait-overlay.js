@@ -1,0 +1,1 @@
+export function installPortraitGuard(){const el=document.createElement('div');el.id='portrait-guard';el.innerHTML='<div class="rotate-card"><div class="rotate-device"><span></span></div><h2>أدر الهاتف للعب</h2><p>تاج الفجر مصمم للعب بالوضع الأفقي.</p></div>';document.body.appendChild(el)}
